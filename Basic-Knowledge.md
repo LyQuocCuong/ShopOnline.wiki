@@ -11,7 +11,7 @@
 ![image7](https://user-images.githubusercontent.com/12446917/140640523-cb28330b-3661-43e0-892f-fc5139fc6d0c.png)
 ![image8](https://user-images.githubusercontent.com/12446917/140640570-021e2822-d330-4b73-ba29-83993c49d9af.png)
 ---
-# AddMVC() vs AddControllersWithViews()
+# AddMVC() vs AddControllers()
 1) AddControllers() -> Web API
 2) AddRazorPages() -> Web need Razor Pages
 3) AddControllerWithViews() -> Model View Controller
