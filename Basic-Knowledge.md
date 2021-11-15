@@ -1,5 +1,15 @@
 
 ---
+# Session
+### 1) Install
+* Use **Microsoft.AspNetCore.Session** package (Is included implicitly by the framework)
+### 2) Condition
+![image9](https://user-images.githubusercontent.com/12446917/141706480-140bff28-2b30-481a-9a11-fa5c4e00256e.png)
+### 3) Note
+![image11](https://user-images.githubusercontent.com/12446917/141707197-c8e73128-a454-40df-9039-1567d1a9ee88.png)
+### 4) Using
+![image10](https://user-images.githubusercontent.com/12446917/141706911-160c7344-545c-42d2-a4c5-722341e4db3b.png)
+---
 # RenderSection & Section
 ### 1) Situation
 ![image3](https://user-images.githubusercontent.com/12446917/140640075-7828ddfa-d682-4f9b-92e8-6459c81964f1.png)
