@@ -1,6 +1,16 @@
 # Authentication
-![20211124_1](https://user-images.githubusercontent.com/12446917/143228706-b277921a-02c1-498b-b326-2eaa032536e4.png)
+### 1) Definition
+![20211124_1](https://user-images.githubusercontent.com/12446917/143840042-c619267d-ef7f-4f06-8ae7-8b5925fa217c.png)
 ![20211124_2](https://user-images.githubusercontent.com/12446917/143229230-e0b162da-e2ba-4d5a-8e70-0fd1e6dcd3f3.png)
+### 2) Register 1 scheme
+![20211129_1](https://user-images.githubusercontent.com/12446917/143839036-73ca8856-4cb4-4b83-93f3-7c136beb8266.png)
+### 3) Register many schemes
+![20211129_2](https://user-images.githubusercontent.com/12446917/143842482-435d7f68-84ef-4eeb-a71e-d93e3825c758.png)
+### 4) Meaning parameters
+![20211129_3](https://user-images.githubusercontent.com/12446917/143842316-d339916c-a3e4-461d-8f3c-2dfbf69e4a4b.png)
+### 5) Using
+![20211129_4](https://user-images.githubusercontent.com/12446917/143843443-b188eb75-d8b0-40cd-a3ba-53a1bdc54bc4.png)
+![20211129_5](https://user-images.githubusercontent.com/12446917/143843754-a79f8886-461f-418c-a25c-da58616c366d.png)
 ---
 # Session
 ### 1) Install
